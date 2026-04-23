@@ -37,7 +37,7 @@ pipeline {
 
         stage('Test API') {
             steps {
-                bat 'podman machine ssh curl http://127.0.0.1:3000/health'
+                bat 'curl http://localhost:3000/health'
             }
         }
     }
