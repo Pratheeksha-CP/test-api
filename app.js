@@ -4,11 +4,11 @@ const app = express();
 const PORT = 3000;
 
 app.get('/', (req, res) => {
-  res.send('Hello from test API');
+  res.send('Hello Pratheeksha this is your test API');
 });
 
 app.get('/health', (req, res) => {
-  res.status(200).json({ status: 'OK' });
+  res.status(200).json({ status: 'working' });
 });
 
 app.listen(PORT, () => {
