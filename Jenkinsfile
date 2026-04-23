@@ -37,6 +37,7 @@ pipeline {
 
         stage('Test API') {
             steps {
+                bat 'timeout /t 10 /nobreak'
                 bat 'curl http://localhost:3000/health'
             }
         }
